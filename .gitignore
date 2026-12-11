@@ -1,0 +1,10 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.*.local
+*.log
+backend/venv/
+backend/sentinelx.db
+backend/__pycache__/
+*.db

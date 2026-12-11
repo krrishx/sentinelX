@@ -1,0 +1,128 @@
+@import "tailwindcss";
+
+@layer base {
+  body {
+    background-color: #EBF0EF;
+    color: #0F172A;
+    font-family: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    -webkit-font-smoothing: antialiased;
+    letter-spacing: -0.01em;
+  }
+  
+  h1, h2, h3, h4, h5, h6 {
+    font-family: 'Outfit', sans-serif;
+    letter-spacing: -0.02em;
+  }
+}
+
+.font-display {
+  font-family: 'Outfit', sans-serif;
+}
+
+.font-body {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+}
+
+.font-mono {
+  font-family: 'JetBrains Mono', monospace;
+  letter-spacing: -0.03em;
+}
+
+/* Precise Text Hierarchy Utilities */
+.heading-primary {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.625rem; /* 26px */
+  line-height: 2rem;
+  font-weight: 800;
+  letter-spacing: -0.025em;
+  color: #0F172A;
+}
+
+.heading-section {
+  font-family: 'Outfit', sans-serif;
+  font-size: 1.125rem; /* 18px */
+  line-height: 1.5rem;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+  color: #1E293B;
+}
+
+.heading-card {
+  font-family: 'Outfit', sans-serif;
+  font-size: 0.875rem; /* 14px */
+  line-height: 1.25rem;
+  font-weight: 700;
+  letter-spacing: -0.015em;
+  color: #1E293B;
+}
+
+.nav-item-text {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.8125rem; /* 13px */
+  font-weight: 600;
+}
+
+.nav-category-header {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.625rem; /* 10px */
+  font-weight: 700;
+  letter-spacing: 0.1em;
+  text-transform: uppercase;
+  color: #94A3B8;
+}
+
+.text-table-header {
+  font-family: 'JetBrains Mono', monospace;
+  font-size: 0.625rem; /* 10px */
+  font-weight: 700;
+  letter-spacing: 0.05em;
+  text-transform: uppercase;
+  color: #64748B;
+}
+
+.text-meta-sub {
+  font-family: 'Plus Jakarta Sans', sans-serif;
+  font-size: 0.75rem; /* 12px */
+  font-weight: 500;
+  color: #64748B;
+}
+
+/* Grey & #E63946 Red Theme Cards */
+.donezo-card {
+  background-color: #FFFFFF;
+  border-radius: 18px;
+  border: 1px solid #E2E8F0;
+  box-shadow: 0 2px 10px -2px rgba(15, 23, 42, 0.04);
+}
+
+.donezo-card-red {
+  background: linear-gradient(145deg, #E63946 0%, #D62839 100%);
+  color: #FFFFFF;
+  border-radius: 18px;
+  border: 1px solid #C1121F;
+  box-shadow: 0 8px 20px -4px rgba(230, 57, 70, 0.35);
+}
+
+.donezo-card-black {
+  background: linear-gradient(145deg, #3A0CA3 0%, #1A005C 100%);
+  color: #FFFFFF;
+  border-radius: 18px;
+  border: 1px solid #3A0CA3;
+  box-shadow: 0 8px 20px -4px rgba(58, 12, 163, 0.35);
+}
+
+/* Custom Scrollbar */
+::-webkit-scrollbar {
+  width: 5px;
+  height: 5px;
+}
+::-webkit-scrollbar-track {
+  background: #EBF0EF;
+}
+::-webkit-scrollbar-thumb {
+  background: #CBD5E1;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #E63946;
+}
